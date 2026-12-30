@@ -22,7 +22,7 @@ I'm an aspiring Data Analyst passionate about working with data, discovering mea
 - Power BI (Learning)
 
 ### 📂 Featured Projects
-- Education Data Analysis – using MySQL | Student Performance, Enrollment, Assessments &amp; Academic Insights
+- OULAD - Education Data Analysis – using MySQL | Student Performance, Enrollment, Assessments &amp; Academic Insights
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/mu-mtrg/malikusman.github.io
